@@ -29,6 +29,8 @@ We plan to evaluate Grok Build for programming, debugging, automated tests, and 
 
 We'll judge these tools on actual project work. We'll track the time spent producing and reviewing outputs, check whether tests catch regressions, and use playtest feedback to assess gameplay changes. That will help us decide which AI-assisted workflows are worth keeping on a small team.
 
+We also aim to document our AI-assisted development workflows, share practical findings through GitHub and X, and provide actionable feedback to the Grok team on bugs, limitations, and opportunities for improvement encountered during real-world game development.
+
 ## Roadmap
 
 1. Select a game concept to take into prototyping.
@@ -38,3 +40,8 @@ We'll judge these tools on actual project work. We'll track the time spent produ
 5. Begin full production with regular playable builds.
 6. Publish a demo and use feedback to prepare the commercial release.
 7. Release the game.
+
+## Public Links
+
+- [GitHub](https://github.com/0x51018)
+- [X](https://x.com/itisntmyaccount)
