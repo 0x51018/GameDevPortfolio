@@ -19,9 +19,9 @@ We're exploring several roguelike concepts for a small commercial game. Our goal
 These projects come from HyoungJin Youn's work before this team formed. Advanced Lunar Lander was a collaboration with a separate project team.
 
 - **FactorRush** is a real-time browser party game prototype with invite links and timed number challenges. [Repository](https://github.com/0x51018/FactorRush)
-- **VINYL FIND** is a mobile-first capstone demo for discovering vinyl records and exploring a simulated resale and group-buying experience. [Repository](https://github.com/0x51018/Tegyeong-Demo) · [Live demo](https://0x51018.github.io/Tegyeong-Demo/)
-- **Local LLM Debate** is a Python and Ollama experiment that runs and logs moderated debates in Korean and English. [Repository](https://github.com/0x51018/Local-LLM-Debate)
 - **Advanced Lunar Lander** is a 2D landing simulator and reinforcement learning research project. HyoungJin contributed to the simulator, play controls, and replay tools. [Portfolio fork](https://github.com/0x51018/AdvancedLunarLander) · [Upstream project](https://github.com/HanyangTechAI/2026-HAI-AdvancedLunarLander)
+- **Local LLM Debate** is a Python and Ollama experiment that runs and logs moderated debates in Korean and English. [Repository](https://github.com/0x51018/Local-LLM-Debate)
+- **VINYL FIND** is an interactive, mobile-first capstone mockup for discovering vinyl records. It shows catalog search, pressing comparisons, and simulated resale and group buying. [Repository](https://github.com/0x51018/Tegyeong-Demo) · [Interactive mockup](https://0x51018.github.io/Tegyeong-Demo/)
 
 ## AI-Assisted Development
 
